@@ -1,34 +1,36 @@
-# Último Hombre · Versión 3
+# Último Hombre · V3, revisión Gauntlet
 
-Web estática publicada mediante GitHub Pages desde la rama `main`, carpeta raíz. No necesita compilación ni servicios de pago.
+Sitio estático para GitHub Pages. Publicación desde `main`, carpeta raíz. Sin compilación ni servicios de pago.
 
-## Diseño
+## Encargo
 
-Referencia de estructura: https://www.lamaravillosaorquestadelalcohol.com/
+Referencia: https://www.lamaravillosaorquestadelalcohol.com/
 
-Identidad propia de Último Hombre: fondo papel, negro, acento teja, logo vectorial original y tipografía de cartel. Se han retirado el fuego, las brasas y el carrusel automático. Dos fotografías seleccionadas; vídeos de Radio Villalba y Sierra Sonora.
+Portada centrada y monocroma dedicada únicamente a **Caminos**, con los textos Último Hombre, folk-rock nihilista, Nuevo videoclip y Sonido directo. Sin fuego, fotografías decorativas ni frases geográficas. Calaveras sin mariposa y mariposas aisladas en una composición estática alrededor de la pieza principal. Conciertos inmediatamente después y fechas próximas por delante de las demás secciones.
 
-## Fuentes
+Debajo: Otros vídeos, Música, La banda y Contrataciones. Se mantienen los enlaces oficiales a Instagram, Spotify, YouTube y https://push.fm/fl/YcPEaXUf.
 
-- Biografía, integrantes, prensa, trabajos y contrataciones: `ÚLTIMO HOMBRE_Dossier.pdf` facilitado por la banda.
-- Logo y letras: páginas 4 y 6 del PDF local `Logos Ultimo Hombre_VECTOR.pdf`, extraídas como trazados SVG. No se han redibujado ni sustituido por una tipografía.
-- Concierto del 11 de diciembre de 2026 en Sala El Tejar, Guadarrama: fecha facilitada por el usuario.
-- Enlaces de Instagram, Spotify, YouTube y Push.fm: los facilitados por el usuario.
+## Caminos, estado de estreno
 
-La bio de la web respeta el dossier; los trabajos se describen con estados de publicación prudentes. El PDF original no se publica: se ha incorporado la información solicitada y se ofrece contactar con la banda para pedir el dossier.
+El usuario confirmó que el videoclip todavía no está disponible. Por eso la portada anuncia **Próximamente** y el botón de reproducción permanece oculto, sin ocupar el foco de teclado. No se reproduce Alcanza el cielo como sustituto.
 
-## Contenido pendiente
+Cuando exista el enlace oficial, poner exclusivamente su identificador de YouTube en `site-data.js`, campo `premiere.youtubeId`. La misma pieza se convierte en el reproductor principal. Mientras el valor sea `null`, no se genera un iframe de Caminos ni se inicia ninguna reproducción.
 
-- Primer videoclip, grabado en directo en El Tejar: anunciado como próximo. Para destacarlo en el botón de portada, sustituir el ID y el título de `data-video` cuando exista su enlace oficial. Hasta entonces el vídeo reproducible se identifica expresamente como «Alcanza el cielo», en acústico.
-- «Condenada Travesía»: EP de tres canciones en preparación. Sin fecha de estreno, carátula, temas inventados ni botón de escucha que anuncie su disponibilidad.
-- Spotify: el dossier recoge «Todo Arde» como primer single publicado. El reproductor oficial del artista y el enlace Push.fm se mantienen; otros lanzamientos se incorporarán con sus enlaces verificados.
-- Fotografías: se usan dos imágenes ya facilitadas desde Instagram. Sus resoluciones originales son 640 × 640 y 640 × 480; reemplazarlas por originales de mayor tamaño cuando estén disponibles.
+Los dos acústicos existentes solo aparecen en Otros vídeos, después de Conciertos, y abren su propio reproductor.
 
-## Edición
+## Datos y fuentes
 
-- `index.html`: contenidos, enlaces y vídeos.
-- `styles.css`: diseño adaptable a móvil.
-- `app.js`: menú y reproductor de YouTube con diálogo y enlace alternativo.
-- `assets/`: fotografías y logos.
+- Biografía, integrantes, prensa, primer single, próximo EP y contratación: dossier facilitado por la banda.
+- Concierto del 11 de diciembre de 2026 en Sala El Tejar, Guadarrama: fecha facilitada por el usuario. No se inventan horarios, precios ni enlace de entradas.
+- Calavera y mariposa: vectores originales ya preparados para el proyecto. Son dos motivos separados, no un logotipo combinado.
+- Dossier íntegro y guía Gauntlet: documentos de trabajo; no se publican. La web incorpora los datos solicitados y ofrece pedir el dossier por correo.
 
-El perfil de Instagram se enlaza para que el visitante envíe un DM; la web no envía mensajes automáticamente.
+## Archivos
+
+- `index.html`: contenidos y orden de secciones.
+- `styles.css`: blanco, negro y grises neutros; adaptación a móvil.
+- `site-data.js`: futura activación del videoclip de Caminos.
+- `app.js`: menú, reproducción y cierre del diálogo.
+- `assets/`: motivos SVG, favicon e imagen para compartir.
+
+La revisión y sus límites se documentan en `GAUNTLET.md`. No se da por comprobada la semejanza visual si la infraestructura no permite abrir o capturar la referencia y el sitio.
