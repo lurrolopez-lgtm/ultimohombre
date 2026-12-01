@@ -3,65 +3,134 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101010">
-  <meta name="description" content="Último Hombre. Folk-rock nihilista desde la Sierra de Guadarrama. Mira nuestros directos, escucha nuestra música y sigue a la banda.">
-  <meta property="og:title" content="Último Hombre · Folk-rock nihilista">
-  <meta property="og:description" content="Desde la Sierra de Guadarrama. Música, vídeos y mucho que hacer arder.">
+  <meta name="theme-color" content="#f7f5ef">
+  <meta name="description" content="Último Hombre. Folk rock de la sierra madrileña, en activo desde 2023. Música, vídeos, conciertos y contrataciones.">
+  <meta property="og:title" content="Último Hombre · Folk rock desde la sierra madrileña">
+  <meta property="og:description" content="Todo Arde, nuestro primer single. Condenada Travesía, próximo EP. Conciertos, vídeos y contacto con la banda.">
   <meta property="og:type" content="website">
-  <title>Último Hombre · Folk-rock nihilista</title>
-  <link rel="icon" href="assets/emblema.jpg">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="motion.css">
-  <script src="app.js" defer></script>
-  <script src="motion.js" defer></script>
+  <meta property="og:url" content="https://lurrolopez-lgtm.github.io/ultimohombre/">
+  <meta property="og:image" content="https://lurrolopez-lgtm.github.io/ultimohombre/assets/ultimo-hombre-social.png">
+  <title>Último Hombre · Web oficial</title>
+  <link rel="icon" href="assets/ultimo-hombre-favicon.png" type="image/png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css?v=3">
+  <script src="app.js?v=3" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
-  <header class="header">
-    <a class="brand" href="#inicio" aria-label="Último Hombre, inicio"><img src="assets/emblema.jpg" width="46" height="46" alt=""><span>ÚLTIMO<br>HOMBRE</span></a>
-    <nav class="navigation" aria-label="Navegación principal" id="navigation"><a href="#musica">MÚSICA</a><a href="#videos">VÍDEOS</a><a href="#banda">LA BANDA</a><a href="#instagram">INSTAGRAM</a></nav>
-    <div class="socials" aria-label="Redes de Último Hombre">
-      <a href="https://open.spotify.com/intl-es/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer" aria-label="Último Hombre en Spotify (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="10" fill="currentColor"/><g fill="none" stroke="#101010" stroke-width="1.7" stroke-linecap="round"><path d="M6.5 9c4-1.3 7.7-.9 11 1"/><path d="M7 12.2c3.4-1 6.7-.7 9.5.8"/><path d="M7.8 15.3c2.6-.7 5.2-.5 7.6.7"/></g></svg></a>
-      <a href="https://www.youtube.com/@UltimoHombreOficial/videos" target="_blank" rel="noopener noreferrer" aria-label="Último Hombre en YouTube (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4" fill="currentColor"/><path d="m10 9 6 3-6 3z" fill="#101010"/></svg></a>
-      <a href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer" aria-label="Último Hombre en Instagram (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor" stroke="none"/></svg></a>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#inicio" aria-label="Último Hombre, inicio"><span>ÚLTIMO<br>HOMBRE</span><span class="brand-caption">FOLK ROCK<br>DESDE 2023</span></a>
+      <button class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menú"><span></span><span></span><span class="menu-label">MENÚ</span></button>
+      <nav class="navigation" id="navigation" aria-label="Navegación principal">
+        <a href="#conciertos">Conciertos</a><a href="#musica">Música</a><a href="#videos">Vídeos</a><a href="#banda">La banda</a><a href="#contrataciones">Contrataciones</a>
+      </nav>
+      <a class="header-instagram" href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer" aria-label="Último Hombre en Instagram (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle class="icon-dot" cx="17.5" cy="6.5" r="1"/></svg></a>
     </div>
-    <button class="menu-toggle" aria-label="Abrir menú" aria-expanded="false" aria-controls="navigation"><span></span><span></span></button>
   </header>
   <main id="contenido">
-    <section class="hero" id="inicio" aria-labelledby="hero-title">
-      <div class="hero-gallery" role="region" aria-roledescription="carrusel" aria-label="Fotografías de Último Hombre">
-        <div class="hero-slide is-active" aria-hidden="false"><img src="assets/en-directo.jpg" width="640" height="640" alt="Último Hombre tocando en directo, con voz, guitarra y batería" fetchpriority="high"></div>
-        <div class="hero-slide" aria-hidden="true"><img src="assets/escenario.jpg" width="640" height="480" alt="La banda al completo tocando al aire libre"></div>
-        <div class="hero-slide" aria-hidden="true"><img src="assets/con-vosotros.jpg" width="640" height="640" alt="El público disfrutando de un concierto de Último Hombre"></div>
+    <section class="hero page-width" id="inicio" aria-labelledby="hero-title">
+      <div class="hero-identity">
+        <h1 id="hero-title" class="sr-only">Último Hombre</h1>
+        <img class="hero-logo" src="assets/ultimo-hombre-logo.svg" width="2000" height="2000" alt="Logo de Último Hombre: una calavera con una mariposa y el nombre de la banda" fetchpriority="high">
+        <p class="hero-origin">Folk rock de la sierra madrileña.</p>
+        <p class="hero-attitude">Una actitud nihilista y vital.</p>
+        <div class="platform-links" aria-label="Escucha y sigue a Último Hombre">
+          <a href="https://open.spotify.com/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer">Spotify</a>
+          <a href="https://www.youtube.com/@UltimoHombreOficial" target="_blank" rel="noopener noreferrer">YouTube</a>
+          <a href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">Instagram</a>
+          <a href="https://push.fm/fl/YcPEaXUf" target="_blank" rel="noopener noreferrer">Más plataformas</a>
+        </div>
       </div>
-      <div class="hero-shade"></div>
-      <canvas class="hero-fire" aria-hidden="true"></canvas>
-      <div class="hero-embers" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
-      <img class="hero-emblem" src="assets/emblema.jpg" width="150" height="150" alt="Emblema de Último Hombre">
-      <div class="hero-topline"><span>FOLK-ROCK NIHILISTA</span><span>SIERRA DE GUADARRAMA</span></div>
-      <div class="hero-title"><h1 id="hero-title">ÚLTIMO<br><span>HOMBRE</span></h1><p>Que la música nos encuentre.</p></div>
-      <button class="hero-play" data-video="cH-hSFpNE2I" data-title="Alcanza el cielo" aria-label="Reproducir Alcanza el cielo aquí"><span class="play-circle"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 4 13 8L8 20z"/></svg></span><span>DALE AL PLAY</span></button>
-      <div class="gallery-controls"><div class="gallery-dots" role="group" aria-label="Elegir fotografía"><button class="is-current" aria-label="Mostrar foto 1: En directo" aria-pressed="true" data-slide="0"></button><button aria-label="Mostrar foto 2: Al aire libre" aria-pressed="false" data-slide="1"></button><button aria-label="Mostrar foto 3: Con vosotros" aria-pressed="false" data-slide="2"></button></div><button class="motion-toggle" aria-pressed="false" aria-label="Pausar animación de portada"><span class="motion-icon" aria-hidden="true">Ⅱ</span><span class="motion-label">PAUSAR</span></button></div>
-      <div class="hero-bottom"><div class="featured-video"><span class="eyebrow">EN DIRECTO · EN ACÚSTICO</span><button data-video="cH-hSFpNE2I" data-title="Alcanza el cielo">Alcanza el cielo <span class="small-play" aria-hidden="true">▶</span></button></div><a class="hero-listen" href="#musica">ESCUCHA A LA BANDA <span class="equalizer" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i></span></a></div>
+      <div class="hero-feature">
+        <p class="eyebrow accent-text">PRÓXIMO VIDEOCLIP</p>
+        <h2>En directo.<br>En El Tejar.</h2>
+        <p class="feature-description">Nuestro primer videoclip está en camino. Grabado íntegramente en directo en la Sala El Tejar de Guadarrama.</p>
+        <div class="featured-film">
+          <button class="film-button" type="button" data-video="cH-hSFpNE2I" data-title="Alcanza el cielo · El Tranvía, Radio Villalba" aria-label="Reproducir Alcanza el cielo, en acústico en Radio Villalba">
+            <img src="assets/en-directo.jpg" width="640" height="640" alt="Último Hombre tocando en directo" fetchpriority="high">
+            <span class="film-scrim" aria-hidden="true"></span><span class="play-circle" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></svg></span>
+            <span class="film-cta">DALE AL PLAY</span>
+          </button>
+          <div class="film-caption"><span>MIENTRAS LLEGA EL VIDEOCLIP</span><p>Alcanza el cielo <span>· En acústico</span></p></div>
+        </div>
+      </div>
     </section>
-    <div class="ticker" aria-hidden="true"><div>ÚLTIMO HOMBRE <span>✳</span> FOLK-ROCK NIHILISTA <span>✳</span> DESDE LA SIERRA <span>✳</span> ÚLTIMO HOMBRE <span>✳</span> FOLK-ROCK NIHILISTA <span>✳</span> DESDE LA SIERRA <span>✳</span></div></div>
-    <section class="music section-pad" id="musica" aria-labelledby="music-title">
-      <div class="section-heading"><span class="eyebrow">SUBE EL VOLUMEN</span><h2 id="music-title">TODO <em>ARDE.</em></h2></div>
-      <div class="music-layout"><div class="music-copy"><p class="lead">Nuestra música.<br>Sin rodeos.</p><p>Folk y rock desde la Sierra de Guadarrama. Escucha a Último Hombre y llévate las canciones contigo.</p><a class="button button-light" href="https://open.spotify.com/intl-es/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer">ESCUCHAR EN SPOTIFY</a><a class="text-link discography-link" href="https://open.spotify.com/intl-es/artist/13JuULxtI4EqCLIz5FMCCD/discography/all" target="_blank" rel="noopener noreferrer">VER DISCOGRAFÍA COMPLETA</a><span class="fineprint">También puedes escuchar aquí mismo.</span></div><div class="spotify-player"><iframe title="Escucha a Último Hombre en Spotify" src="https://open.spotify.com/embed/artist/13JuULxtI4EqCLIz5FMCCD?utm_source=generator&theme=0" width="100%" height="452" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe><a class="text-link player-fallback" href="https://open.spotify.com/intl-es/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer">Abrir el perfil en Spotify</a></div></div>
+
+    <section class="concerts section-pad" id="conciertos" aria-labelledby="concerts-title">
+      <div class="page-width">
+        <div class="section-top"><h2 id="concerts-title">Conciertos</h2><span class="eyebrow">PRÓXIMA FECHA</span></div>
+        <article class="concert-row">
+          <time class="concert-date" datetime="2026-12-11"><span>11</span><span>DIC<br>2026</span></time>
+          <div class="concert-place"><h3>Sala El Tejar</h3><p>Guadarrama · Madrid</p></div>
+          <a class="button button-dark" href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">MÁS INFORMACIÓN</a>
+        </article>
+      </div>
     </section>
+
+    <section class="music section-pad page-width" id="musica" aria-labelledby="music-title">
+      <div class="section-top"><h2 id="music-title">Música</h2><a class="underlined" href="https://push.fm/fl/YcPEaXUf" target="_blank" rel="noopener noreferrer">Elige tu plataforma</a></div>
+      <div class="music-grid">
+        <article class="upcoming-release">
+          <p class="eyebrow">LO PRÓXIMO · EP</p>
+          <h3>Condenada<br><em>Travesía.</em></h3>
+          <p class="release-detail">Tres canciones.<br>Nuestro próximo trabajo.</p>
+          <p class="release-status">En preparación</p>
+          <img class="release-mark" src="assets/ultimo-hombre-letras.svg" width="2000" height="2000" alt="" aria-hidden="true" loading="lazy">
+        </article>
+        <article class="current-release">
+          <div class="release-heading"><div><p class="eyebrow">YA DISPONIBLE · SINGLE · 2026</p><h3>Todo Arde</h3></div><span class="release-number" aria-hidden="true">UH</span></div>
+          <p>El primer single de Último Hombre.</p>
+          <div class="spotify-player"><iframe title="Escucha a Último Hombre en Spotify" src="https://open.spotify.com/embed/artist/13JuULxtI4EqCLIz5FMCCD?utm_source=generator&amp;theme=0" width="100%" height="352" loading="lazy" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
+          <a class="underlined" href="https://open.spotify.com/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer">Abrir en Spotify</a>
+        </article>
+      </div>
+    </section>
+
     <section class="videos section-pad" id="videos" aria-labelledby="videos-title">
-      <div class="section-heading horizontal"><div><span class="eyebrow">ASÍ SONAMOS</span><h2 id="videos-title">EN <em>DIRECTO.</em></h2></div><a class="text-link" href="https://www.youtube.com/@UltimoHombreOficial/videos" target="_blank" rel="noopener noreferrer">TODO EL CANAL EN YOUTUBE</a></div>
-      <div class="video-grid">
-        <article class="video-card"><button class="video-thumb" data-video="kcP7btKN1EM" data-title="Las dos mareas" aria-label="Reproducir Las dos mareas"><img src="https://i.ytimg.com/vi/kcP7btKN1EM/hqdefault.jpg" width="480" height="360" loading="lazy" alt="Las dos mareas, directo en Sierra Sonora"><span class="thumb-play" aria-hidden="true">▶</span><span class="duration">4:48</span></button><span class="eyebrow">PODCAST SIERRA SONORA</span><h3><button data-video="kcP7btKN1EM" data-title="Las dos mareas">Las dos mareas</button></h3></article>
-        <article class="video-card"><button class="video-thumb" data-video="MIl5-yL8UJA" data-title="Sin piedad" aria-label="Reproducir Sin piedad"><img src="https://i.ytimg.com/vi/MIl5-yL8UJA/hqdefault.jpg" width="480" height="360" loading="lazy" alt="Sin piedad, Directos del Local"><span class="thumb-play" aria-hidden="true">▶</span><span class="duration">4:05</span></button><span class="eyebrow">DIRECTOS DEL LOCAL #2</span><h3><button data-video="MIl5-yL8UJA" data-title="Sin piedad">Sin piedad</button></h3></article>
-        <article class="video-card"><button class="video-thumb" data-video="A4WB57jfCTE" data-title="Laberinto tecnológico" aria-label="Reproducir Laberinto tecnológico"><img src="https://i.ytimg.com/vi/A4WB57jfCTE/hqdefault.jpg" width="480" height="360" loading="lazy" alt="Laberinto tecnológico, Directos del Local"><span class="thumb-play" aria-hidden="true">▶</span><span class="duration">3:10</span></button><span class="eyebrow">DIRECTOS DEL LOCAL #1</span><h3><button data-video="A4WB57jfCTE" data-title="Laberinto tecnológico">Laberinto tecnológico</button></h3></article>
+      <div class="page-width">
+        <div class="section-top"><h2 id="videos-title">Vídeos</h2><a class="underlined" href="https://www.youtube.com/@UltimoHombreOficial/videos" target="_blank" rel="noopener noreferrer">Todo el canal de YouTube</a></div>
+        <div class="video-grid">
+          <article class="video-card">
+            <button type="button" class="video-thumbnail" data-video="cH-hSFpNE2I" data-title="Alcanza el cielo · El Tranvía, Radio Villalba" aria-label="Reproducir Alcanza el cielo en Radio Villalba"><img src="https://i.ytimg.com/vi/cH-hSFpNE2I/hqdefault.jpg" width="480" height="360" loading="lazy" alt="Alcanza el cielo, sesión acústica de Último Hombre"><span class="thumbnail-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></svg></span></button>
+            <div class="video-caption"><span class="eyebrow">EL TRANVÍA · RADIO VILLALBA</span><h3><button type="button" data-video="cH-hSFpNE2I" data-title="Alcanza el cielo · El Tranvía, Radio Villalba">Alcanza el cielo</button></h3><p>En acústico</p></div>
+          </article>
+          <article class="video-card">
+            <button type="button" class="video-thumbnail" data-video="kcP7btKN1EM" data-title="Las dos mareas · Sierra Sonora" aria-label="Reproducir Las dos mareas en Sierra Sonora"><img src="https://i.ytimg.com/vi/kcP7btKN1EM/hqdefault.jpg" width="480" height="360" loading="lazy" alt="Las dos mareas, sesión de Último Hombre en Sierra Sonora"><span class="thumbnail-play" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="m9 5 11 7-11 7z"/></svg></span></button>
+            <div class="video-caption"><span class="eyebrow">ASOCIACIÓN DE MÚSICOS SIERRA SONORA</span><h3><button type="button" data-video="kcP7btKN1EM" data-title="Las dos mareas · Sierra Sonora">Las dos mareas</button></h3><p>Sesión acústica · Podcast</p></div>
+          </article>
+        </div>
       </div>
     </section>
-    <section class="band" id="banda" aria-labelledby="band-title"><div class="band-image"><img src="assets/escenario.jpg" width="640" height="480" alt="Los músicos de Último Hombre en un concierto al aire libre" loading="lazy"><span>DESDE LA SIERRA. CON VOSOTROS.</span></div><div class="band-copy"><span class="eyebrow">ÚLTIMO HOMBRE</span><h2 id="band-title">FOLK.<br>ROCK.<br><em>NIHILISMO.</em></h2><p>Somos una banda de folk-rock nihilista oriunda de la Sierra de Guadarrama.</p><p>El resto, que lo digan las canciones.</p><a class="text-link" href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">SÍGUENOS EN INSTAGRAM</a></div></section>
-    <section class="instagram section-pad" id="instagram" aria-labelledby="instagram-title"><div class="section-heading horizontal"><div><span class="eyebrow">AL OTRO LADO DEL ESCENARIO</span><h2 id="instagram-title">SEGUIMOS <em>AQUÍ.</em></h2></div><a class="text-link" href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">@ULTIMOHOMBREOFICIAL</a></div><div class="photo-grid"><a href="https://www.instagram.com/ultimohombreoficial/p/DYiYor3CIex/" target="_blank" rel="noopener noreferrer" aria-label="Ver fotografía del concierto en Instagram"><img src="assets/en-directo.jpg" width="640" height="640" loading="lazy" alt="La banda sobre el escenario"><span>LA BANDA</span></a><a href="https://www.instagram.com/ultimohombreoficial/p/DatSBbYCGdX/" target="_blank" rel="noopener noreferrer" aria-label="Ver fotografías del directo al aire libre en Instagram"><img src="assets/escenario.jpg" width="640" height="480" loading="lazy" alt="Último Hombre, música al aire libre"><span>EN DIRECTO</span></a><a href="https://www.instagram.com/ultimohombreoficial/p/DaJaS5ACOrO/" target="_blank" rel="noopener noreferrer" aria-label="Ver publicación con el público en Instagram"><img src="assets/con-vosotros.jpg" width="640" height="640" loading="lazy" alt="El público disfrutando de la música de la banda"><span>CON VOSOTROS</span></a></div><div class="instagram-note"><p>Directos, ensayos y lo que viene.</p><a class="button button-outline" href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">VER INSTAGRAM</a></div></section>
-    <section class="closing"><img src="assets/emblema.jpg" width="100" height="100" loading="lazy" alt="Emblema de Último Hombre"><p>NOS VEMOS<br><em>EN LAS CANCIONES.</em></p><div class="closing-socials"><a href="https://www.youtube.com/@UltimoHombreOficial/videos" target="_blank" rel="noopener noreferrer">YOUTUBE</a><a href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">INSTAGRAM</a><a href="https://open.spotify.com/intl-es/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer">SPOTIFY</a></div></section>
+
+    <section class="band section-pad page-width" id="banda" aria-labelledby="band-title">
+      <div class="section-top"><h2 id="band-title">La banda</h2><span class="eyebrow">SIERRA MADRILEÑA · DESDE 2023</span></div>
+      <div class="band-grid">
+        <div class="band-copy">
+          <p class="band-intro">Folk rock.<br>Una mirada directa.</p>
+          <p>Último Hombre es una banda emergente oriunda de la sierra madrileña. En activo desde 2023, su música combina distintas influencias que dan forma a su propio sonido.</p>
+          <p>El grupo desarrolla un proyecto de temas originales en castellano, con letras que abordan lo mundano desde una mirada directa y sin pretensiones. Último Hombre no busca ajustarse a una sola etiqueta, sino sumirnos en un viaje que explora estilos y emociones dentro de un marco claro: el folk rock con una actitud nihilista y vital.</p>
+          <p>Tras sus primeras publicaciones en YouTube en junio de 2024, a principios de 2026 la banda lanzó <em>Todo Arde</em>, su primer single. Su siguiente trabajo es <em>Condenada Travesía</em>, un EP de tres canciones.</p>
+          <p>En 2026 han pasado por Sierra Sonora y El Tranvía de Radio Villalba, donde interpretaron algunos de sus temas en versión acústica.</p>
+          <a class="underlined dossier-link" href="#contrataciones">Contactar con la banda</a>
+        </div>
+        <div class="band-visual">
+          <figure class="band-photo"><img src="assets/escenario.jpg" width="640" height="480" loading="lazy" alt="Los cuatro integrantes de Último Hombre tocando al aire libre"><figcaption>ÚLTIMO HOMBRE · EN DIRECTO</figcaption></figure>
+          <dl class="members"><div><dt>Tricio Sarmiento</dt><dd>Guitarra acústica y voz</dd></div><div><dt>Jota Fernández</dt><dd>Guitarra eléctrica</dd></div><div><dt>Oscar Lupión</dt><dd>Bajo y coros</dd></div><div><dt>Miguel Talens</dt><dd>Batería</dd></div></dl>
+        </div>
+      </div>
+    </section>
+
+    <section class="booking section-pad" id="contrataciones" aria-labelledby="booking-title">
+      <div class="booking-inner page-width">
+        <div><p class="eyebrow">CONCIERTOS · SALAS · FESTIVALES</p><h2 id="booking-title">Contrataciones</h2><p class="booking-description">Habla directamente con la banda.</p><a class="button button-paper" href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">ESCRÍBENOS POR INSTAGRAM</a></div>
+        <div class="booking-contact"><p class="contact-person">Contacto · Tricio</p><a class="contact-email" href="mailto:triciosarmiento@gmail.com">triciosarmiento@gmail.com</a><a class="contact-phone" href="tel:+34669020033">669 020 033</a><a class="underlined" href="mailto:triciosarmiento@gmail.com?subject=Solicitud%20de%20dossier%20de%20%C3%9Altimo%20Hombre">Solicitar dossier por correo</a></div>
+      </div>
+    </section>
   </main>
-  <footer><span>© <span id="year">2026</span> ÚLTIMO HOMBRE</span><span>FOLK-ROCK NIHILISTA · SIERRA DE GUADARRAMA</span><a href="#inicio">VOLVER AL INICIO</a></footer>
-  <dialog id="video-dialog" aria-labelledby="video-title"><div class="dialog-header"><h2 id="video-title">Alcanza el cielo</h2><button class="dialog-close" aria-label="Cerrar vídeo">CERRAR <span aria-hidden="true">×</span></button></div><div id="video-container"></div><p class="dialog-footer">ÚLTIMO HOMBRE · <a id="youtube-fallback" href="https://www.youtube.com/watch?v=cH-hSFpNE2I" target="_blank" rel="noopener noreferrer">Ver en YouTube</a></p></dialog>
+  <footer class="site-footer page-width"><p>© <span id="year">2026</span> Último Hombre</p><div class="footer-links"><a href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://open.spotify.com/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer">Spotify</a><a href="https://www.youtube.com/@UltimoHombreOficial" target="_blank" rel="noopener noreferrer">YouTube</a><a href="https://push.fm/fl/YcPEaXUf" target="_blank" rel="noopener noreferrer">Push.fm</a></div><a href="#inicio" class="back-top">Volver arriba</a></footer>
+  <dialog id="video-dialog" aria-labelledby="video-title"><div class="dialog-header"><h2 id="video-title">Último Hombre</h2><button class="dialog-close" type="button" aria-label="Cerrar vídeo">CERRAR <span aria-hidden="true">×</span></button></div><div id="video-container"></div><p class="dialog-footer"><a id="youtube-fallback" href="https://www.youtube.com/@UltimoHombreOficial" target="_blank" rel="noopener noreferrer">Ver directamente en YouTube</a></p></dialog>
 </body>
 </html>
