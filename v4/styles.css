@@ -15,3 +15,83 @@ dialog{width:min(1120px,calc(100% - 24px));max-width:calc(100% - 24px);padding:0
 @media(max-width:760px){.premiere-labels{font-size:.75rem;letter-spacing:.08em}.poster-status{font-size:.6875rem}.concert-date{flex-direction:column;align-items:flex-start;gap:8px}.concert-date>span:last-child{font-size:.875rem;letter-spacing:.03em;line-height:1.45}.video-card-play>.eyebrow{font-size:.6875rem}}
 @media(max-width:760px){.premiere-heading h1{font-size:clamp(74px,23vw,140px)}}
 @media(max-width:360px){.premiere-heading h1{font-size:74px}}
+
+
+.header-socials .spotify-disc{fill:currentColor;stroke:none}
+.header-socials .spotify-lines{fill:none;stroke:#fff;stroke-width:1.6;stroke-linecap:round}
+.release-list{width:min(820px,100%);margin:auto}
+.release-row{display:flex;align-items:center;justify-content:space-between;gap:30px;border-top:1px solid #111;border-bottom:1px solid #111;padding:30px 0}
+.release-info h3{font-family:var(--serif);font-style:italic;font-size:3rem;line-height:1.1;font-weight:500;margin:10px 0 0}
+.release-info .eyebrow{color:var(--gray)}
+.release-fanlink{min-width:145px}
+.biography-layout{display:grid;grid-template-columns:260px minmax(0,1fr);gap:65px;align-items:start}
+.biography-photo{width:100%;max-width:260px;margin:6px 0 0}
+.biography-photo img{width:100%;height:auto;filter:grayscale(1)}
+.biography-copy p{font-size:1rem;line-height:1.9;margin:0 0 22px}
+.biography-copy h3{font-family:var(--serif);font-size:2rem;font-style:italic;line-height:1.15;font-weight:500;margin:32px 0 17px}
+.biography-copy p a{text-decoration:underline;text-underline-offset:4px}
+.biography-copy .members{margin-top:5px}
+.booking-inner{grid-template-columns:1.2fr 1fr;gap:48px}
+.booking-identity{display:flex;gap:28px;align-items:center;min-width:0}
+.booking-logo{width:140px;height:auto;flex-shrink:0;filter:invert(1)}
+.booking-heading{min-width:0}
+.booking-heading{overflow-wrap:anywhere}
+.booking-heading h2{font-size:clamp(38px,4.2vw,56px)}
+.booking-heading .eyebrow{font-size:.625rem;letter-spacing:.1em}
+.instagram-dm{gap:12px;padding-inline:18px}
+.instagram-dm svg{width:21px;height:21px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linejoin:round;flex-shrink:0}
+.booking-profile{display:block;width:fit-content;font-size:.75rem;line-height:1.6;margin:14px 0 0;min-height:36px}
+.booking[data-contact-mode="instagram"] .booking-inner{grid-template-columns:1fr;gap:0}
+.booking[data-contact-mode="instagram"] .booking-identity{justify-content:center}
+.booking[data-contact-mode="instagram"] .booking-heading h2{font-size:clamp(44px,5vw,66px)}
+@media(max-width:1100px){
+ .biography-layout{grid-template-columns:230px minmax(0,1fr);gap:40px}
+ .biography-photo{max-width:230px}
+ .booking-inner{grid-template-columns:1.2fr 1fr;gap:30px}
+ .booking-logo{width:105px}
+ .booking-identity{gap:20px}
+ .booking-heading h2{font-size:2.5rem}
+ .instagram-dm{font-size:.8125rem;padding-inline:12px}
+}
+@media(max-width:760px){
+ .release-row{gap:24px;padding-block:25px}
+ .release-info h3{font-size:2.75rem}
+ .release-fanlink{min-width:125px}
+ .biography-layout{grid-template-columns:1fr;gap:32px}
+ .biography-photo{max-width:240px;margin:0 auto}
+ .biography-copy h3{font-size:2rem}
+ .booking-inner{grid-template-columns:1fr;gap:35px}
+ .booking-identity{flex-direction:column;gap:24px}
+ .booking-logo{width:140px}
+ .booking-heading h2{font-size:3.25rem}
+ .instagram-dm{font-size:.875rem;justify-content:center;padding-inline:18px}
+ .booking-profile{margin-inline:auto}
+ .header-inner{gap:10px}
+ .header-socials>a{width:32px}
+ .brand{font-size:1.375rem}
+ .menu-toggle{margin-left:0}
+}
+@media(max-width:360px){
+ .brand{font-size:1.0625rem}
+ .header-socials>a{width:29px}
+ .header-inner{gap:7px}
+ .release-row{gap:18px;align-items:flex-start;flex-direction:column}
+ .release-info h3{font-size:2.5rem}
+ .release-fanlink{width:100%}
+ .booking-heading h2{font-size:2.8125rem}
+}
+
+@media(min-width:761px) and (max-width:1100px){
+ .header-inner{min-height:72px}
+ .header-socials{margin-left:auto}
+ .menu-toggle{position:relative;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:5px;width:44px;min-height:48px;padding:7px;flex-shrink:0}
+ .menu-toggle>span:not(.menu-label){width:23px;height:1px;background:currentColor}
+ .menu-label{font-size:.5625rem;line-height:1.3;letter-spacing:.08em;margin-top:4px}
+ .navigation{display:none;position:absolute;top:72px;left:0;right:0;z-index:20;border-bottom:1px solid var(--line);background:#fff;padding:15px 20px 24px}
+ .navigation.open{display:flex;flex-direction:column;align-items:stretch;gap:0}
+ .navigation>a{padding:11px 0;font-size:1rem}
+ .menu-toggle[aria-expanded=true]>span:first-child{transform:translateY(3px) rotate(45deg)}
+ .menu-toggle[aria-expanded=true]>span:nth-child(2){transform:translateY(-3px) rotate(-45deg)}
+ .booking-logo{width:90px}
+ .booking-heading h2{font-size:2.25rem}
+}
