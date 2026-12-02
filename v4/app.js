@@ -1,5 +1,22 @@
 (() => {
   'use strict';
+
+  const themeButton = document.querySelector('#theme-toggle');
+  const themeLabel = themeButton.querySelector('[data-theme-label]');
+  const applyTheme = (theme, persist = false) => {
+    const dark = theme === 'dark';
+    document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    themeLabel.textContent = dark ? 'Ver en blanco' : 'Ver en negro';
+    themeButton.setAttribute('aria-pressed', String(dark));
+    themeButton.setAttribute('aria-label', dark ? 'Cambiar la página a blanco' : 'Cambiar la página a negro');
+    document.querySelector('meta[name="theme-color"]').setAttribute('content', dark ? '#000000' : '#ffffff');
+    if (persist) {
+      try { window.localStorage.setItem('ultimo-hombre-theme', dark ? 'dark' : 'light'); } catch {}
+    }
+  };
+  applyTheme(document.documentElement.dataset.theme);
+  themeButton.addEventListener('click', () => applyTheme(document.documentElement.dataset.theme === 'dark' ? 'light' : 'dark', true));
+
   const menu = document.querySelector('.menu-toggle');
   const navigation = document.querySelector('.navigation');
   const closeMenu = () => {
@@ -18,7 +35,7 @@
   document.addEventListener('keydown', event => {
     if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { closeMenu(); menu.focus(); }
   });
-  window.matchMedia('(min-width:761px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
+  window.matchMedia('(min-width:1281px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
   const premiere = window.ULTIMO_HOMBRE?.premiere?.youtubeId;
   const validVideo = value => typeof value === 'string' && /^[\w-]{11}$/.test(value);
   if (validVideo(premiere)) {
@@ -60,3 +77,4 @@
   dialog.addEventListener('close', () => { container.replaceChildren(); document.body.classList.remove('modal-open'); trigger?.focus({preventScroll:true}); });
   document.querySelector('#year').textContent = new Date().getFullYear();
 })();
+

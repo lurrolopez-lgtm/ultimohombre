@@ -62,3 +62,11 @@ Se aplicó el nuevo encargo del usuario: Música antes de Otros vídeos; un úni
 El orden actual es Inicio, Conciertos, Música, Otros vídeos, Biografía y Contrataciones. La ausencia de fotografías y el orden documentados en la revisión inicial ya no describen esta entrega. Hay una sola fotografía, dentro de Biografía. No hay reproductor Spotify ni anuncio de EP dentro de Música; la mención al EP se conserva únicamente en el texto íntegro del dossier. No hay tienda.
 
 Comprobaciones: orden del documento y navegación; contenido del dossier frente al PDF; lanzamiento y fanlink; tres enlaces sociales de cabecera; recursos nuevos; conservación de portada y conciertos; sintaxis de JavaScript. No se repitieron las pruebas del reproductor porque su código no cambió. La vista previa nativa del navegador no estuvo disponible, por lo que estos ajustes no cuentan con una nueva verificación visual renderizada.
+
+## Cambio de tema y cierre de contacto, 2 de diciembre de 2026
+
+El usuario concretó que se retirasen correo, teléfono y solicitud de dossier. Se eliminó esa columna del HTML y Contrataciones ocupa todo el ancho, con el logo, el DM y el enlace alternativo al perfil de Instagram. Esta instrucción resuelve el pendiente registrado en la revisión editorial anterior.
+
+Se añadió al menú un botón Ver en negro / Ver en blanco que actualiza el tema completo y recuerda la elección, tolerando navegadores con almacenamiento bloqueado. Fondo negro puro, textos blancos, motivos SVG invertidos e iconos adaptados al tema. Caminos conserva su cuadro. Música vuelve a ofrecer el reproductor negro de Spotify para Todo Arde, conservando su fanlink; ya no se aplica el diseño sin reproductor de la revisión anterior.
+
+9 pruebas de contratos aprobadas con DOM simulado: las 6 anteriores, cambio de tema en ambos sentidos, restauración de la preferencia y continuidad de menú y vídeo con almacenamiento bloqueado. Sintaxis JS y comprobaciones de contenido correctas. El acceso nativo al navegador seguía sin estar disponible; no se atribuye a estas pruebas una validación visual renderizada ni una comprobación de reproducción externa de Spotify.
