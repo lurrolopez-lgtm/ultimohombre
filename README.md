@@ -1,36 +1,30 @@
-# Último Hombre · V3, revisión Gauntlet
+# Último Hombre · Página principal (V4)
 
-Sitio estático para GitHub Pages. Publicación desde `main`, carpeta raíz. Sin compilación ni servicios de pago.
+Versión principal para móvil y escritorio, basada en la V4.
 
-## Encargo
+URL: https://lurrolopez-lgtm.github.io/ultimohombre/
 
-Referencia: https://www.lamaravillosaorquestadelalcohol.com/
+Conserva el rediseño monocromo de Caminos, el estado Próximamente confirmado para el videoclip y Conciertos inmediatamente debajo. Todos los archivos y motivos SVG están incluidos en esta carpeta; no depende de los recursos de la portada principal.
 
-Portada centrada y monocroma dedicada únicamente a **Caminos**, con los textos Último Hombre, folk-rock nihilista, Nuevo videoclip y Sonido directo. Sin fuego, fotografías decorativas ni frases geográficas. Calaveras sin mariposa y mariposas aisladas en una composición estática alrededor de la pieza principal. Conciertos inmediatamente después y fechas próximas por delante de las demás secciones.
+La revisión del diseño se recoge en GAUNTLET.md. Las pruebas están en tests/contracts.test.cjs.
 
-Debajo: Otros vídeos, Música, La banda y Contrataciones. Se mantienen los enlaces oficiales a Instagram, Spotify, YouTube y https://push.fm/fl/YcPEaXUf.
 
-## Caminos, estado de estreno
+## Ajustes editoriales del 2 de diciembre de 2026
 
-El usuario confirmó que el videoclip todavía no está disponible. Por eso la portada anuncia **Próximamente** y el botón de reproducción permanece oculto, sin ocupar el foco de teclado. No se reproduce Alcanza el cielo como sustituto.
+Orden actual: Inicio, Conciertos, Música, Otros vídeos, Biografía y Contrataciones.
+Música muestra Todo Arde con su reproductor negro de Spotify y su fanlink de lanzamiento. Los perfiles de Instagram, Spotify y YouTube siguen en la cabecera.
+Biografía incorpora los apartados completos del dossier (biografía, trabajos, prensa e integrantes), con su fotografía original a tamaño discreto.
+Contrataciones incluye el logo original, acceso a DM de Instagram y enlace alternativo al perfil. Se han eliminado teléfono, correo y solicitud de dossier. Contrataciones ocupa toda la fila.
+Sin tienda. Caminos conserva el estado Próximamente.
 
-Cuando exista el enlace oficial, poner exclusivamente su identificador de YouTube en `site-data.js`, campo `premiere.youtubeId`. La misma pieza se convierte en el reproductor principal. Mientras el valor sea `null`, no se genera un iframe de Caminos ni se inicia ninguna reproducción.
+## Blanco y negro
 
-Los dos acústicos existentes solo aparecen en Otros vídeos, después de Conciertos, y abren su propio reproductor.
+El menú incluye Ver en negro / Ver en blanco. La elección se guarda en el navegador; si el almacenamiento está bloqueado, el cambio sigue funcionando durante la visita. El fondo, textos, bordes y motivos de la página cambian juntos. El cuadro de Caminos mantiene su apariencia y su estado Próximamente.
 
-## Datos y fuentes
+Validación: 9 pruebas de comportamiento (incluidas las 6 existentes) y comprobaciones de contenido. Ejecutar `node --test tests/contracts.test.cjs`.
 
-- Biografía, integrantes, prensa, primer single, próximo EP y contratación: dossier facilitado por la banda.
-- Concierto del 11 de diciembre de 2026 en Sala El Tejar, Guadarrama: fecha facilitada por el usuario. No se inventan horarios, precios ni enlace de entradas.
-- Calavera y mariposa: vectores originales ya preparados para el proyecto. Son dos motivos separados, no un logotipo combinado.
-- Dossier íntegro y guía Gauntlet: documentos de trabajo; no se publican. La web incorpora los datos solicitados y ofrece pedir el dossier por correo.
+## Versiones publicadas
 
-## Archivos
-
-- `index.html`: contenidos y orden de secciones.
-- `styles.css`: blanco, negro y grises neutros; adaptación a móvil.
-- `site-data.js`: futura activación del videoclip de Caminos.
-- `app.js`: menú, reproducción y cierre del diálogo.
-- `assets/`: motivos SVG, favicon e imagen para compartir.
-
-La revisión y sus límites se documentan en `GAUNTLET.md`. No se da por comprobada la semejanza visual si la infraestructura no permite abrir o capturar la referencia y el sitio.
+- Principal (V4): https://lurrolopez-lgtm.github.io/ultimohombre/
+- Principal anterior (V3): https://lurrolopez-lgtm.github.io/ultimohombre/v3/
+- Copia V4: https://lurrolopez-lgtm.github.io/ultimohombre/v4/
