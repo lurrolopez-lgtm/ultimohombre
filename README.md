@@ -2,7 +2,7 @@
 
 Versión principal para móvil y escritorio, basada en la V4.
 
-URL: https://lurrolopez-lgtm.github.io/ultimohombre/
+URL: https://ultimohombre.es/
 
 Conserva el rediseño monocromo de Caminos, el estado Próximamente confirmado para el videoclip y Conciertos inmediatamente debajo. Todos los archivos y motivos SVG están incluidos en esta carpeta; no depende de los recursos de la portada principal.
 
@@ -25,6 +25,10 @@ Validación: 9 pruebas de comportamiento (incluidas las 6 existentes) y comproba
 
 ## Versiones publicadas
 
-- Principal (V4): https://lurrolopez-lgtm.github.io/ultimohombre/
-- Principal anterior (V3): https://lurrolopez-lgtm.github.io/ultimohombre/v3/
-- Copia V4: https://lurrolopez-lgtm.github.io/ultimohombre/v4/
+- Principal (V4): https://ultimohombre.es/
+- Principal anterior (V3): https://ultimohombre.es/v3/
+- Copia V4: https://ultimohombre.es/v4/
+
+## Dominio
+
+Dominio de GitHub Pages: `ultimohombre.es`, declarado en `CNAME`. DNS administrado en Hostinger. El dominio raíz y www apuntan a GitHub Pages.
