@@ -23,11 +23,9 @@ El menú incluye Ver en negro / Ver en blanco. La elección se guarda en el nave
 
 Validación: 9 pruebas de comportamiento (incluidas las 6 existentes) y comprobaciones de contenido. Ejecutar `node --test tests/contracts.test.cjs`.
 
-## Versiones publicadas
+## Copias de versiones
 
-- Principal (V4): https://ultimohombre.es/
-- Principal anterior (V3): https://ultimohombre.es/v3/
-- Copia V4: https://ultimohombre.es/v4/
+Las carpetas V3 y V4 se conservan en la rama `archivo-versiones-v3-v4`. Solo se publica la página principal.
 
 ## Dominio
 
