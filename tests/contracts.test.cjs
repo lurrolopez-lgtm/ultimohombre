@@ -88,7 +88,7 @@ test('Opening from a downloaded file uses the correct external video',()=>{
 });
 
 test('Theme switches white to black and back without changing the premiere',()=>{
- const {elements,document,storage,themeLabel}=run(null);
+ const {elements,document,storage,themeLabel}=run(null,'https:',{saved:'light'});
  const toggle=elements['#theme-toggle'];
  assert.equal(document.documentElement.dataset.theme,'light');
  assert.equal(themeLabel.textContent,'Ver en negro');
@@ -112,15 +112,28 @@ test('Theme is restored before page content loads, with a matching button',()=>{
  assert.equal(document.documentElement.dataset.theme,'dark');
  assert.equal(themeLabel.textContent,'Ver en blanco');
  assert.equal(elements['#theme-toggle'].getAttribute('aria-pressed'),'true');
- assert.equal(run(null,'https:',{saved:'invalid'}).document.documentElement.dataset.theme,'light');
+ assert.equal(run(null,'https:',{saved:'invalid'}).document.documentElement.dataset.theme,'dark');
+ assert.equal(run(null,'https:',{saved:'light'}).document.documentElement.dataset.theme,'light');
 });
 test('Blocked browser storage does not break theme, menu or video playback',()=>{
  const {elements,document,videos}=run(null,'https:',{blocked:true});
- elements['#theme-toggle'].fire('click');
  assert.equal(document.documentElement.dataset.theme,'dark');
+ elements['#theme-toggle'].fire('click');
+ assert.equal(document.documentElement.dataset.theme,'light');
  elements['.menu-toggle'].fire('click');
  assert.equal(elements['.menu-toggle'].getAttribute('aria-expanded'),'true');
  videos[0].fire('click');
  assert.equal(elements['#video-dialog'].open,true);
  assert.equal(elements['.menu-toggle'].getAttribute('aria-expanded'),'false');
+});
+
+test('First visit opens in black before app initialization',()=>{
+ const {elements,document,themeLabel}=run(null);
+ assert.equal(document.documentElement.dataset.theme,'dark');
+ assert.equal(themeLabel.textContent,'Ver en blanco');
+ assert.equal(elements['#theme-toggle'].getAttribute('aria-pressed'),'true');
+ assert.equal(elements['meta[name="theme-color"]'].getAttribute('content'),'#000000');
+ const markup=fs.readFileSync(path.join(site,'index.html'),'utf8');
+ assert(markup.includes('<html lang="es" data-theme="dark">'));
+ assert(markup.includes('<meta name="theme-color" content="#000000">'));
 });

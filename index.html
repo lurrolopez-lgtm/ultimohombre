@@ -1,9 +1,9 @@
 <!doctype html>
-<html lang="es" data-theme="light">
+<html lang="es" data-theme="dark">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#ffffff">
+  <meta name="theme-color" content="#000000">
   <meta name="application-version" content="4">
   <meta name="description" content="Último Hombre · folk-rock nihilista. Conciertos, vídeos y música. Conciertos, música y contrataciones.">
   <meta property="og:title" content="Último Hombre — En directo">
@@ -15,7 +15,7 @@
   <link rel="icon" type="image/png" href="assets/favicon.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <script id="theme-init">(() => { let theme = 'light'; try { theme = window.localStorage.getItem('ultimo-hombre-theme') === 'dark' ? 'dark' : 'light'; } catch {} document.documentElement.dataset.theme = theme; document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#000000' : '#ffffff'); })();</script><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
+  <script id="theme-init">(() => { let theme = 'dark'; try { theme = window.localStorage.getItem('ultimo-hombre-theme') === 'light' ? 'light' : 'dark'; } catch {} document.documentElement.dataset.theme = theme; document.querySelector('meta[name="theme-color"]').setAttribute('content', theme === 'dark' ? '#000000' : '#ffffff'); })();</script><link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500;1,600&amp;display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css?v=45">
   <script src="site-data.js?v=45" defer></script>
   <script src="app.js?v=45" defer></script>
@@ -25,7 +25,7 @@
   <header class="site-header">
     <div class="header-inner">
       <a class="brand" href="#inicio" aria-label="Último Hombre, inicio">Último Hombre</a>
-      <nav class="navigation" id="navigation" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#conciertos">Conciertos</a><a href="#musica">Música</a><a href="#videos">Otros vídeos</a><a href="#banda">Biografía</a><a href="#contrataciones">Contrataciones</a><button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="false" aria-label="Cambiar la página a negro"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18Z"></path></svg><span data-theme-label>Ver en negro</span></button></nav>
+      <nav class="navigation" id="navigation" aria-label="Navegación principal"><a href="#inicio">Inicio</a><a href="#conciertos">Conciertos</a><a href="#musica">Música</a><a href="#videos">Otros vídeos</a><a href="#banda">Biografía</a><a href="#contrataciones">Contrataciones</a><button type="button" class="theme-toggle" id="theme-toggle" aria-pressed="true" aria-label="Cambiar la página a blanco"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"></circle><path d="M12 3a9 9 0 0 1 0 18Z"></path></svg><span data-theme-label>Ver en blanco</span></button></nav>
       <div class="header-socials"><a href="https://www.instagram.com/ultimohombreoficial/" target="_blank" rel="noopener noreferrer" aria-label="Instagram (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"></rect><circle cx="12" cy="12" r="4"></circle><circle class="icon-dot" cx="17.5" cy="6.5" r="1"></circle></svg></a><a href="https://open.spotify.com/artist/13JuULxtI4EqCLIz5FMCCD" target="_blank" rel="noopener noreferrer" aria-label="Spotify (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><circle class="spotify-disc" cx="12" cy="12" r="10"></circle><g class="spotify-lines"><path d="M6.5 9c4-1.3 7.7-.9 11 1"></path><path d="M7 12.2c3.4-1 6.7-.7 9.5.8"></path><path d="M7.8 15.3c2.6-.7 5.2-.5 7.6.7"></path></g></svg></a><a href="https://www.youtube.com/@UltimoHombreOficial" target="_blank" rel="noopener noreferrer" aria-label="YouTube (nueva pestaña)"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="5" width="20" height="14" rx="4"></rect><path class="youtube-play" d="m10 9 6 3-6 3z"></path></svg></a></div>
       <button type="button" class="menu-toggle" aria-expanded="false" aria-controls="navigation" aria-label="Abrir menú"><span></span><span></span><span class="menu-label">MENÚ</span></button>
     </div>
