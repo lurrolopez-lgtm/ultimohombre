@@ -36,17 +36,22 @@
     if (event.key === 'Escape' && menu.getAttribute('aria-expanded') === 'true') { closeMenu(); menu.focus(); }
   });
   window.matchMedia('(min-width:1281px)').addEventListener('change', event => { if (event.matches) closeMenu(); });
-  const premiere = window.ULTIMO_HOMBRE?.premiere?.youtubeId;
+  const premiereConfig = window.ULTIMO_HOMBRE?.premiere;
+  const premiere = premiereConfig?.youtubeId;
   const validVideo = value => typeof value === 'string' && /^[\w-]{11}$/.test(value);
   if (validVideo(premiere)) {
     const surface = document.querySelector('#caminos-premiere');
     const play = document.querySelector('#premiere-play');
     surface.dataset.state = 'available';
-    surface.setAttribute('aria-label', 'Caminos. Nuevo videoclip de Último Hombre. Sonido directo.');
+    const premiereTitle = premiereConfig.title || 'Caminos · Sonido directo';
+    const premiereDescription = premiereConfig.description || 'Caminos · Nuevo videoclip · Sonido directo';
+    surface.setAttribute('aria-label', premiereDescription);
+    play.dataset.title = premiereTitle;
+    play.setAttribute('aria-label', `Reproducir ${premiereTitle} de Último Hombre`);
     play.dataset.video = premiere;
     play.hidden = false;
     document.querySelector('#poster-status').hidden = true;
-    document.querySelector('#premiere-state').textContent = 'Caminos · Nuevo videoclip · Sonido directo';
+    document.querySelector('#premiere-state').textContent = premiereDescription;
   }
   const dialog = document.querySelector('#video-dialog');
   const container = document.querySelector('#video-container');
